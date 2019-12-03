@@ -74,7 +74,7 @@ The AND operation is valid for all comparison operators:
 
 It is allowed to use `@` to establish stability constraints when performing basic comparisons. Effective stability constraints are: `stable`,` RC`, `beta`,` alpha`, `dev`. For example: `>= 1.2.0@alpha`
 
-It is also allowed to use the `-stability flag` to establish stability requirements when performing other comparisons (including basic comparisons), such as: `^1.2.0-beta`
+It is also allowed to use the `stability flag` to establish stability requirements when performing other comparisons (including basic comparisons), such as: `^1.2.0-beta`
 
 If the constraints you use do not explicitly define stability, the default stability strategy will be used: `-dev` or `-stable`, depending on the operator used. If you want constraints to use the stable version you need to display the declaration yourself
 
