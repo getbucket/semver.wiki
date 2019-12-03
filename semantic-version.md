@@ -38,7 +38,7 @@ Wildcards allowed: `X`,`x`,`*`
 
 ## Hyphen (-)
 
-Hyphen(-) hyphen specifies the version to the left of greater than or equal to (>=) and the version to the right of less than or equal to (<=). For example: `1.0-2.0` means:`>= 1.0.0-dev <2.1.0-dev`, while `1.0.0-2.0.0` is equivalent to:`>= 1.0.0-dev <=2.0.0-dev` (note that `<=`)
+Hyphen(-) hyphen specifies the version to the left of greater than or equal to (>=) and the version to the right of less than or equal to (<=). For example: `1.0-2.0` means: `>= 1.0.0-dev <2.1.0-dev`, while `1.0.0-2.0.0` is equivalent to:`>= 1.0.0-dev <=2.0.0-dev` (note that `<=`)
 
 ## Basic comparison
 
@@ -56,11 +56,11 @@ Filling in a constraint directly with a version without applying any other manip
 
 The version parser allows `AND` operation, using spaces: ` ` or `,` .
 
-For example: `>= 1.0 <1.1 || > = 1.2` means:` (>= 1.0.0-dev and <1.1.0-dev) or (>= 1.2.0-dev) `
+For example: `>= 1.0 <1.1 || > = 1.2` means: ` (>= 1.0.0-dev and <1.1.0-dev) or (>= 1.2.0-dev) `
 
-`` `csharp
-^ 1.2! = 1.5 || ^ 3.0 //(>= 1.2.0-dev and <2.0.0-dev and != 1.5.0) || (>= 3.0.0-dev <4.0.0-dev)
-`` `
+```csharp
+^1.2 !=1.5 || ^3.0 // (>=1.2.0-dev and <2.0.0-dev and !=1.5.0) || (>=3.0.0-dev <4.0.0-dev)
+```
 
 The AND operation is valid for all comparison operators:
 
@@ -72,7 +72,7 @@ The AND operation is valid for all comparison operators:
 
 ## Stability constraint
 
-It is allowed to use `@` to establish stability constraints when performing basic comparisons. Effective stability constraints are: `stable`,` RC`, `beta`,` alpha`, `dev`. For example: `>= 1.2.0@alpha`
+It is allowed to use `@` to establish stability constraints when performing basic comparisons. Effective stability constraints are: `stable`,` RC`, `beta`,` alpha`, `dev`. For example: `>=1.2.0@alpha`
 
 It is also allowed to use the `stability flag` to establish stability requirements when performing other comparisons (including basic comparisons), such as: `^1.2.0-beta`
 
