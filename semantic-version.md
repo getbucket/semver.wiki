@@ -64,11 +64,11 @@ For example: `>= 1.0 <1.1 || > = 1.2` means: ` (>= 1.0.0-dev and <1.1.0-dev) or 
 
 The AND operation is valid for all comparison operators:
 
--Exactconstraints
--Basic Comparators
--X Range
--Caret Range
--Tilde Range
+- Exactconstraints
+- Basic Comparators
+- X Range
+- Caret Range
+- Tilde Range
 
 ## Stability constraint
 
